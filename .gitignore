@@ -1,0 +1,7 @@
+# Personal / generated outputs — NEVER commit (they contain YOUR group + chat data)
+groups.json
+restore_snippet.js
+*.snippet.js
+backup-*.json
+__pycache__/
+*.pyc
